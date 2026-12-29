@@ -7,8 +7,8 @@ This project demonstrates object-oriented programming and console-based user int
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/LenderDiam/TicTacTao.git
-   cd TicTacTao/src
+   git clone https://github.com/LenderDiam/tic-tac-toe-cli.git
+   cd tic-tac-toe-cli/src
    ```
 
 2. **Compile the project**
